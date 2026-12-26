@@ -1,0 +1,6 @@
+---
+description: Keep Cloudy.Email transactional preview edits offline and validate retries
+globs: "**/*.{js,mjs,html,css}"
+alwaysApply: false
+---
+Edit fictional content in messages.js. Keep the in-memory transport and sandboxed preview. No API keys, real recipients, delivery calls, external assets or deployment. Preserve the same event ID when retrying. Run npm test after changes and check the HTML and text views locally.

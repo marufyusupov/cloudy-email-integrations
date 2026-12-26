@@ -1,5 +1,11 @@
 # Cloudy.Email simulation starter
 
+## AI app starters
+
+[Cursor](templates/cursor/) · [Replit](templates/replit/) · [Bolt.new](templates/bolt/) · [Prompt library](https://app.cloudy.email/integrations/prompts/)
+
+Download a standalone ZIP from the [integrations directory](https://app.cloudy.email/integrations/) or open any starter folder. With Node.js 22 or later, run `npm test`, then `npm start` and visit http://127.0.0.1:3000/. Each folder includes 12 prompts and platform setup instructions. Simulations use fictional data and run without API keys or package installs.
+
 Use the Supabase Edge Function alone or pair it with the Lovable React panel. No actual message delivery, reset requests, verification tokens, account creation, payment actions, migrations or database triggers are included. Every preview uses fictional Northstar data, reader@example.com and inert example.invalid links. The function has one destination for Cloudy calls, the simulation endpoint. There is no switch to live delivery.
 
 [Lovable setup](https://app.cloudy.email/integrations/lovable/) · [Supabase setup](https://app.cloudy.email/integrations/supabase/) · [Download both templates and the offline demo](https://app.cloudy.email/integrations/cloudy-templates.zip)

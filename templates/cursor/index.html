@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; img-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-src 'self' about:; form-action 'none'; base-uri 'none'">
+<title>Cloudy.Email · Cursor preview</title><link rel="stylesheet" href="style.css"></head>
+<body><header><img width="175" src="logo.png" alt="Cloudy.Email"><small>Cursor / OFFLINE</small></header>
+<main><h1>Preview an email</h1><p>Fictional data only. No delivery or email credits. Refresh to clear the session.</p>
+<div class="layout"><section><label for="event">Email type</label>
+<select id="event"><option value="welcome">Welcome</option><option value="verification">Email verification</option><option value="reset">Password reset</option><option value="order">Order confirmation</option></select>
+<button id="run">Run simulation</button><button id="retry" disabled>Retry same event</button>
+<p role="status">Choose an email to begin.</p><code></code></section>
+<section><small>EMAIL PREVIEW</small><h2>Waiting for a simulation</h2><p id="recipient"></p>
+<button id="toggle" hidden>Plain text</button><iframe sandbox="" title="Simulated email" hidden></iframe><pre hidden></pre></section></div></main>
+<script type="module" src="app.js"></script></body></html>

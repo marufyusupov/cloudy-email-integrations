@@ -1,0 +1,13 @@
+{
+  "name": "cloudy-replit-preview",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node test.mjs",
+    "start": "node server.mjs",
+    "dev": "node server.mjs --workspace"
+  }
+}
