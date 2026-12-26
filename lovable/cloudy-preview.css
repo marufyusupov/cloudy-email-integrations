@@ -1,0 +1,26 @@
+.cloudy-lab{max-width:1050px;margin:0 auto;padding:22px;color:#102d4b;font:16px/1.5 system-ui,sans-serif}
+.cloudy-lab *{box-sizing:border-box}
+.cloudy-lab :is(h1,h2,h3,p){margin:0 0 9px;line-height:1.35;overflow-wrap:anywhere}
+.cloudy-lab h1{font-size:clamp(30px,5vw,46px);letter-spacing:-.045em}
+.cloudy-lab h2{font-size:20px;margin-bottom:16px}
+.cloudy-lab h3{font-size:18px;margin-top:16px}
+.cloudy-lab p,.cloudy-lab span{color:#47637d;font-size:15px;display:block}
+.cl-head{background:linear-gradient(105deg,#edfaff,#d5f2ff);border-radius:22px;padding:26px;margin-bottom:20px}
+.cl-head small{color:#006995;letter-spacing:.12em;font-size:12px;font-weight:bold}
+.cl-grid{display:grid;grid-template-columns:320px 1fr;gap:20px;align-items:start}
+.cl-panel{background:white;padding:22px;min-width:0;border:1px solid #d1e1ec;border-radius:20px;box-shadow:0 10px 26px #13365707}
+.cloudy-lab button{cursor:pointer;color:#006998;background:#fff;font:600 15px/1.5 system-ui;border:0;border-radius:12px}
+.cloudy-lab .cl-choice{color:#173752;width:100%;display:block;border:1px solid #d2e3ef;text-align:left;padding:11px 14px;margin-bottom:10px}
+.cl-choice span{font-size:13px;font-weight:400}
+.cloudy-lab .cl-choice[aria-pressed=true]{border-color:#058cc5;background:#eaf8ff;color:#005980}
+.cloudy-lab .cl-primary{color:white;background:#0079ac;border-radius:40px;width:100%;padding:12px;margin-top:10px}
+.cloudy-lab button:disabled{cursor:wait;opacity:.7}
+.cl-retry{display:block;margin:12px auto 0}
+.cl-line{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.cloudy-lab [role=status]{color:#006c54;font-size:14px}
+.cloudy-lab [role=alert]{color:#a42516;font-size:14px}
+.cloudy-lab iframe,.cloudy-lab pre,.cl-empty{background:#f0f5fa;border:0;border-radius:14px;margin-top:12px;width:100%;min-height:354px}
+.cloudy-lab iframe{height:390px}
+.cloudy-lab pre,.cl-empty{padding:28px;white-space:pre-wrap;overflow-wrap:anywhere}
+.cl-empty{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+@media(max-width:760px){.cl-grid{grid-template-columns:1fr}.cloudy-lab{padding:10px}.cl-panel,.cl-head{padding:15px}.cloudy-lab iframe{height:510px}}

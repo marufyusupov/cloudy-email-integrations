@@ -1,0 +1,2 @@
+[functions.cloudy-preview]
+verify_jwt = true
