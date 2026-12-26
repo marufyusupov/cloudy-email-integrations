@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cloudy.Email"
+  short_description: "Preview transactional emails and test retries offline"
+  default_prompt: "Use $cloudy-email to simulate a welcome email and verify duplicate protection offline."

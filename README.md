@@ -4,6 +4,17 @@ Use the Supabase Edge Function alone or pair it with the Lovable React panel. No
 
 [Lovable setup](https://app.cloudy.email/integrations/lovable/) · [Supabase setup](https://app.cloudy.email/integrations/supabase/) · [Download both templates and the offline demo](https://app.cloudy.email/integrations/cloudy-templates.zip)
 
+## AI coding skills
+
+Use Node.js 22 or later. Choose one folder and copy its cloudy-email directory into the matching project location. Review any existing files before merging. Open a new session in the project.
+
+| Assistant | Source | Project destination | Prompt |
+| --- | --- | --- | --- |
+| Claude Code | [Skill](skills/claude-code/cloudy-email/) | `.claude/skills/cloudy-email/` | `/cloudy-email Simulate a welcome email offline` |
+| Codex | [Skill](skills/codex/cloudy-email/) | `.agents/skills/cloudy-email/` | `$cloudy-email Simulate a welcome email offline` |
+
+[Download the skills and see setup instructions](https://app.cloudy.email/integrations/). To test from this repository without an assistant, run `node skills/codex/cloudy-email/scripts/simulate.mjs welcome` or substitute `claude-code` for `codex`. Available events are welcome, verification, reset and order. Each run checks a simulated message, a duplicate retry and a conflicting change entirely in memory. No credentials, network calls or email credits are needed.
+
 ## Try it without an account
 
 Download and extract the linked ZIP for the prebuilt demo. The GitHub source tree contains the two templates and tests. Run the static demo from the demo directory with `python3 -m http.server 51987 --bind 127.0.0.1` and open http://127.0.0.1:51987/. It uses synthetic credentials and in-memory fixtures with the Cloudy simulation request handler. No external network requests. Refreshing clears the replay history.
