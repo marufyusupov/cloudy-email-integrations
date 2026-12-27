@@ -73,3 +73,7 @@ Use the same Edge Function and follow [the Lovable prompt and manual setup](lova
 Run `sh tests/run.sh` from this folder with Deno 2.5 or later. The tests use a snapshot of Cloudy's simulation handler with an in-memory storage callback and mocked Supabase authentication. Run tests/browser.mjs with Playwright and Chrome against the demo on port 51987. The ZIP includes a prebuilt demo. Tests use synthetic data only.
 
 [Supabase secrets](https://supabase.com/docs/guides/functions/secrets) · [Function authorization](https://supabase.com/docs/guides/functions/auth-headers) · [Lovable Supabase integration](https://docs.lovable.dev/integrations/supabase)
+
+## Related Cloudy.Email projects
+
+[API quickstart](https://app.cloudy.email/docs/) · [Node.js and TypeScript](https://www.npmjs.com/package/@cloudy-email/sdk) · [Python](https://pypi.org/project/cloudy-email/) · [MCP setup](https://app.cloudy.email/mcp/) · [MCP package](https://www.npmjs.com/package/@cloudy-email/mcp) · [Starter projects](https://github.com/marufyusupov/cloudy-email-integrations) · [Developer guides](https://app.cloudy.email/guides/)
